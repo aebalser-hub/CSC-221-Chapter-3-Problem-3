@@ -1,0 +1,32 @@
+Start Program
+
+Display Program Title and Description
+
+Prompt user for Loan Amount (L)
+Prompt user for Annual Interest Rate (percent)
+Prompt user for Number of Payments (N)
+
+If L <= 0, display error and end.
+If annual rate <0, display error and end.
+If N <=0, display error and end.
+
+Compute monthlyRate =annualRate / 100) / 12
+
+If monthlyRate euals 0
+	monthlyPayment = L / N
+Else
+	factor = (1 + monthlyRate)^N
+	monthlyPayment + (M=monthlyRate * factor / (factor - 1)) * L
+End if
+
+amoutPaidBack = monthlyPayment * N
+interestPaid = amountPaidBack - L
+
+Display loan amount
+Display monthly interest rate
+Display number of payments
+Display monthly payment
+Display amount paid back
+Display interest paid
+
+End Program
